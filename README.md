@@ -53,7 +53,7 @@ You'll need:
 Parts of this pipeline's code structure were developed with ChatGPT assistance for logic
 integration in specific segments (noted inline in the notebook markdown/comments); all
 validation, testing, and final implementation were done manually. This is consistent with
-how I work generally — I use AI tools to speed up boilerplate and structuring, while owning
+how I work generally: I use AI tools to speed up boilerplate and structuring, while owning
 the design decisions, testing, and correctness checks myself.
 
 ## Notes
