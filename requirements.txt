@@ -1,0 +1,7 @@
+pandas
+requests
+matplotlib
+sqlalchemy
+psycopg2-binary
+python-dotenv
+schedule
